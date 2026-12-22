@@ -1,0 +1,29 @@
+name: RyuAI
+options:
+  bundleIdPrefix: com.rudient
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  RyuAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: RyuAI
+        excludes:
+          - Info.plist
+    resources:
+      - path: RyuAI/Web
+        type: folder
+    info:
+      path: RyuAI/Info.plist
+    settings:
+      base:
+        PRODUCT_NAME: RyuAI
+        PRODUCT_BUNDLE_IDENTIFIER: com.rudient.ryuai.atlanticroulette
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        ENABLE_BITCODE: "NO"
